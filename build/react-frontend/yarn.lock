@@ -579,10 +579,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource/inter@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "@fontsource/inter@npm:5.3.0"
-  checksum: 10c0/568601c10c83601c23005f8cd7434499df6e007eaa22c4dabbb1dcae327cc8e4a148ece8d4a4edaa8bafc5d2371ea97a37d1cc91ffbed77a43e2d8c15a6e831b
+"@fontsource/inter@npm:^5.3.1":
+  version: 5.3.1
+  resolution: "@fontsource/inter@npm:5.3.1"
+  checksum: 10c0/7ee0550ce6c3447ef33d2ba077660175a03cda0db5580f85be454eb727b71a29f9ca4eb5025cdf91d44de052fde22a6064cb86d862d51410a5a17e023396fb32
   languageName: node
   linkType: hard
 
@@ -2003,7 +2003,7 @@ __metadata:
   resolution: "helm-rollback-web-frontend@workspace:."
   dependencies:
     "@eslint/js": "npm:^10.0.1"
-    "@fontsource/inter": "npm:^5.3.0"
+    "@fontsource/inter": "npm:^5.3.1"
     "@material-ui/core": "npm:^4.12.4"
     "@material-ui/icons": "npm:^4.11.3"
     "@types/node": "npm:^26.6.11"
